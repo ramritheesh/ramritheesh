@@ -5,7 +5,7 @@
 **Open to Full-Time Roles & Paid Internships:** AI/ML Engineer · Generative AI / RAG Engineer · Data Scientist · Python Backend / Software Engineer
 
 - **GitHub:** [github.com/ramritheesh](https://github.com/ramritheesh)
-- **LinkedIn:** [linkedin.com/in/k-v-ram-ritheesh-068122300](https://www.linkedin.com/in/k-v-ram-ritheesh-068122300/)
+- **LinkedIn:** [linkedin.com/in/k-v-ram-ritheesh](https://www.linkedin.com/in/k-v-ram-ritheesh/)
 - **Email:** [ram123ritheesh@gmail.com](mailto:ram123ritheesh@gmail.com)
 
 ---
@@ -33,6 +33,7 @@ I build end-to-end AI/ML, Retrieval-Augmented Generation (RAG), and Python backe
 
 ### Additional Projects
 - **Career.OS — AI Career Assistant:** Full-stack Express/MongoDB/React career tool with JWT auth, PDF resume parsing, Hugging Face embeddings, and Gemini RAG chat ([career-os-ai-career-assistant](https://github.com/ramritheesh/career-os-ai-career-assistant)).
+- **ScamShield AI:** Full-stack React 19 + FastAPI + Gemini (`gemini-3.6-flash`) app for text/screenshot scam detection and interactive recovery checklists ([ScamShield-AI](https://github.com/ramritheesh/ScamShield-AI)).
 - **Olist Customer & Revenue Intelligence:** Six-stage PostgreSQL analytics workflow (`DATE_TRUNC` cohorts, retention, delivery delay impact) paired with Power BI report pages ([olist-customer-revenue-intelligence](https://github.com/ramritheesh/olist-customer-revenue-intelligence)).
 - **Enterprise Knowledge RAG:** FastAPI + ChromaDB + Ollama RAG prototype with retrieval/answer evaluation scripts and a pytest suite ([enterprise-knowledge-rag](https://github.com/ramritheesh/enterprise-knowledge-rag)).
 
